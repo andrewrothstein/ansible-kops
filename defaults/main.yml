@@ -1,6 +1,6 @@
 ---
 # defaults file for kops
-kops_ver: v1.31.0
+kops_ver: v1.37.0
 kops_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -357,3 +357,212 @@ kops_checksums:
     darwin-arm64: sha256:e9c0c2a1412b60aaeb5af11cc0bbac20a679ff1833f7d5d9fc5ce742f8b847be
     # https://github.com/kubernetes/kops/releases/download/v1.31.0/kops-windows-amd64.sha256
     windows-amd64: sha256:41156c92da8066674362c579b544884eec6dc139dab4a5112be7f4a4a0c2c8e1
+  v1.32.0:
+    # https://github.com/kubernetes/kops/releases/download/v1.32.0/kops-linux-amd64.sha256
+    linux-amd64: sha256:90161a312728ad05001db17f341e5b802056a50ff63f7fd38fc0e3393f72ceeb
+    # https://github.com/kubernetes/kops/releases/download/v1.32.0/kops-linux-arm64.sha256
+    linux-arm64: sha256:b894c6714182454115a3e032c0260080a955f7aa45f0063a980a93bab1c4c89b
+    # https://github.com/kubernetes/kops/releases/download/v1.32.0/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:950632f08952fd63e87afc8bbbf55ee74021cf1a6e03de4dc8d2dc03a33fb43a
+    # https://github.com/kubernetes/kops/releases/download/v1.32.0/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:fce33bb3ac21068926841079f22c9cf11fe25c62281f4732a230adfa68883867
+    # https://github.com/kubernetes/kops/releases/download/v1.32.0/kops-windows-amd64.sha256
+    windows-amd64: sha256:0a8f929dbc82ab1b36aaae1b9a093c530972d145ba064c64fbaecd77d7617a1a
+  v1.32.1:
+    # https://github.com/kubernetes/kops/releases/download/v1.32.1/kops-linux-amd64.sha256
+    linux-amd64: sha256:586c06275f24e62071cee0b2635b437441464a36ad5e1b0eac1ada1ac5bb4c1b
+    # https://github.com/kubernetes/kops/releases/download/v1.32.1/kops-linux-arm64.sha256
+    linux-arm64: sha256:6e46d3895b8f5a01211f0e9b2dfddef10dc16f34d7f63334b763430223ecae3d
+    # https://github.com/kubernetes/kops/releases/download/v1.32.1/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:6550e080d3a8ae1551a8cae97a399e7e248ed00fc11ed5e6c7ce3f73c50ad150
+    # https://github.com/kubernetes/kops/releases/download/v1.32.1/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:e6b92fa98511d0ba3ec2ccdb73625f208d4a97c72ed2aa24b7ff2be9c4c25378
+    # https://github.com/kubernetes/kops/releases/download/v1.32.1/kops-windows-amd64.sha256
+    windows-amd64: sha256:a17c2e96a72d895090d7b20d10cb6d0cb494b63305c620ee10a1ca63c820f3e5
+  v1.32.2:
+    # https://github.com/kubernetes/kops/releases/download/v1.32.2/kops-linux-amd64.sha256
+    linux-amd64: sha256:a987d2e880a07f5210a6891f5915ad5de94d1c9397e60eac2b97f68400142a35
+    # https://github.com/kubernetes/kops/releases/download/v1.32.2/kops-linux-arm64.sha256
+    linux-arm64: sha256:7c2e1ed4bb87880a127178d16fc2dd70f83cbd7bcbbcbcfbecd87492d792e158
+    # https://github.com/kubernetes/kops/releases/download/v1.32.2/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:b50d6434882d2fc5b4de6c11301215dbc91cebf6fc9ab5987ed362c572c284f4
+    # https://github.com/kubernetes/kops/releases/download/v1.32.2/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:6843048868cc18a56b7c9ca79543afac9e501f4acd8e7977a4cd094f58751043
+    # https://github.com/kubernetes/kops/releases/download/v1.32.2/kops-windows-amd64.sha256
+    windows-amd64: sha256:1fae106c9a0271c1474c25ddc26b92a98c69bff9c78523bf2b0b399689d0982e
+  v1.32.4:
+    # https://github.com/kubernetes/kops/releases/download/v1.32.4/kops-linux-amd64.sha256
+    linux-amd64: sha256:9e267eaf3a6756e8f64c1b9aa020d1337dcde3330c078fd34712129f0f800cd7
+    # https://github.com/kubernetes/kops/releases/download/v1.32.4/kops-linux-arm64.sha256
+    linux-arm64: sha256:b0369ba64599bef6d07924ae996546f014802a670ec17ffe49a95862b43ad167
+    # https://github.com/kubernetes/kops/releases/download/v1.32.4/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:4465f903bd7888ec9629655f6744764235e86cd16bac96318b1f051069fff0d4
+    # https://github.com/kubernetes/kops/releases/download/v1.32.4/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:4603e8a88c7ac0c957ab1282c62f317ed44cb2c5c424a76521802f0dc19f8a40
+    # https://github.com/kubernetes/kops/releases/download/v1.32.4/kops-windows-amd64.sha256
+    windows-amd64: sha256:2ea7dffe4a4258caeffd8f3da5d18565234eb6c3f281a90e27a0a4cc2147d62d
+  v1.33.0:
+    # https://github.com/kubernetes/kops/releases/download/v1.33.0/kops-linux-amd64.sha256
+    linux-amd64: sha256:d8f6180ac23980b35a4d204d0ad8821500e30e3c5aa25f4bc40b895edacbd82d
+    # https://github.com/kubernetes/kops/releases/download/v1.33.0/kops-linux-arm64.sha256
+    linux-arm64: sha256:adfa5249fffb2ba04b139d4bd4f7beee89b92fa5e1eb8c18b447e2fdfe4e0440
+    # https://github.com/kubernetes/kops/releases/download/v1.33.0/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:282e506138533f91474292e222028e05c385e437a73a40b00c1148d888c4a7e1
+    # https://github.com/kubernetes/kops/releases/download/v1.33.0/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:5d849ef3221cd9ed8e364f17dd9462ce76a0a872753669ba7bec7a87f56f128d
+    # https://github.com/kubernetes/kops/releases/download/v1.33.0/kops-windows-amd64.sha256
+    windows-amd64: sha256:791d503f6373dfe5b3132be8a9a85a8dc90fefb061a5fa209a34816c3f63d6ae
+  v1.33.1:
+    # https://github.com/kubernetes/kops/releases/download/v1.33.1/kops-linux-amd64.sha256
+    linux-amd64: sha256:13c239593373f22b11b587a0ed9b3eb2ad46f07819e89d3dff6bb0695ba810b3
+    # https://github.com/kubernetes/kops/releases/download/v1.33.1/kops-linux-arm64.sha256
+    linux-arm64: sha256:9b0e1a28f9d8e4d947a5b273e8f92d0b1940651e8ae8b853a02ed876bd6dd000
+    # https://github.com/kubernetes/kops/releases/download/v1.33.1/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:9b3f99baa5c3978cb2d50d20b1c4ad0836ce31ca9f10db18f952d2b7b1fb6e96
+    # https://github.com/kubernetes/kops/releases/download/v1.33.1/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:5e4f815f489dbaf59178dd5b99b98ca524a12adb1f81f9d0ea012e51d3e50daa
+    # https://github.com/kubernetes/kops/releases/download/v1.33.1/kops-windows-amd64.sha256
+    windows-amd64: sha256:a34276afb8f546c3fe49b4f4a70e223776b1d3d7571f73471bacff558fabf708
+  v1.33.2:
+    # https://github.com/kubernetes/kops/releases/download/v1.33.2/kops-linux-amd64.sha256
+    linux-amd64: sha256:ad882256abc58d9feed3e0c3689133806ad2ba9a6369ebe950cef32ae5036ad6
+    # https://github.com/kubernetes/kops/releases/download/v1.33.2/kops-linux-arm64.sha256
+    linux-arm64: sha256:fcf423b383fc10e7dca5dafa917c6c45102bbda11c65190002bb2bcdf98f70e5
+    # https://github.com/kubernetes/kops/releases/download/v1.33.2/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:3c15a65ab6a25847f93be978b02a1b312f1ba57b8323892be4918ab3e4be47ac
+    # https://github.com/kubernetes/kops/releases/download/v1.33.2/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:31ec9c829d10f4a7d50c1114aa718969e979893ca8b31f4d4e10a39d678ef801
+    # https://github.com/kubernetes/kops/releases/download/v1.33.2/kops-windows-amd64.sha256
+    windows-amd64: sha256:ecbdf8d6179ede12ae86474e2ad489390d06663c4fc1e4840290dddb53f8fb6d
+  v1.34.0:
+    # https://github.com/kubernetes/kops/releases/download/v1.34.0/kops-linux-amd64.sha256
+    linux-amd64: sha256:a381908881146711dd3fa9aa05ea975487631763b42c767a5ed9595f8f5caa05
+    # https://github.com/kubernetes/kops/releases/download/v1.34.0/kops-linux-arm64.sha256
+    linux-arm64: sha256:c255ad8a70a06ff36bca01ddb75978e6eec1cc56b1482bc932bdf27a85807e82
+    # https://github.com/kubernetes/kops/releases/download/v1.34.0/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:90efb44f6ee8ee471fa76ca84a9d7650aab5d183e615c45b6a9416abeda21610
+    # https://github.com/kubernetes/kops/releases/download/v1.34.0/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:b90cdc828c5f7b229ddcd68a1c4d557313e2dcf2aac2f410bca8401110d11615
+    # https://github.com/kubernetes/kops/releases/download/v1.34.0/kops-windows-amd64.sha256
+    windows-amd64: sha256:90bf0552f2585a599da42e72fc44a579c53d8b12ec97ecfb5358902eb7eb8c64
+  v1.34.1:
+    # https://github.com/kubernetes/kops/releases/download/v1.34.1/kops-linux-amd64.sha256
+    linux-amd64: sha256:596140c31bb1499e7633e5de6789ce0324571c204ee80b1da7168744daf0d30e
+    # https://github.com/kubernetes/kops/releases/download/v1.34.1/kops-linux-arm64.sha256
+    linux-arm64: sha256:5ddb308b161ad1ef94686888ec04d114557f258e6a923484b74be141cecd8ed1
+    # https://github.com/kubernetes/kops/releases/download/v1.34.1/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:0c34a0809ea7c29322c25840a1c4a2abecd4f0bab1a8b975b1fb9fd3df236c86
+    # https://github.com/kubernetes/kops/releases/download/v1.34.1/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:eb03aa42c5b8fc73ba12a31ed925f679507e8c5922d29b4f0c3f26a1718f0180
+    # https://github.com/kubernetes/kops/releases/download/v1.34.1/kops-windows-amd64.sha256
+    windows-amd64: sha256:75513058f301903dca937252a64d7efa01686de9bc8ec0ac4efcfca2f245241e
+  v1.34.2:
+    # https://github.com/kubernetes/kops/releases/download/v1.34.2/kops-linux-amd64.sha256
+    linux-amd64: sha256:70e0d3a60884b31942e7da825c362777693516a363cc8a29e7e7da6b3800ec91
+    # https://github.com/kubernetes/kops/releases/download/v1.34.2/kops-linux-arm64.sha256
+    linux-arm64: sha256:68d3b698656d4f7e8a8695cf2d7fe8841ef6eb85366ea5c54faf660dfe841704
+    # https://github.com/kubernetes/kops/releases/download/v1.34.2/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:db85f4828e3688b591b9e6a8c914d15c35581d6e91d50384a48ccf2799ec160e
+    # https://github.com/kubernetes/kops/releases/download/v1.34.2/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:4b0ea89ee2fffcd1bc1b35982f5515d8a92d3f9797afe8694778fa34ac8a8ea0
+    # https://github.com/kubernetes/kops/releases/download/v1.34.2/kops-windows-amd64.sha256
+    windows-amd64: sha256:dffb615ec8afa2f3758faedbf9b2133da4f3c0229df43fdc80494584027a197f
+  v1.34.3:
+    # https://github.com/kubernetes/kops/releases/download/v1.34.3/kops-linux-amd64.sha256
+    linux-amd64: sha256:b814aef3af79b8ce43496c71880025ed33d32ec6bf308f164f3507bdde031749
+    # https://github.com/kubernetes/kops/releases/download/v1.34.3/kops-linux-arm64.sha256
+    linux-arm64: sha256:39b73926f60e6b20166bc0cd946686d05c27431882a146f0f732891a4829db22
+    # https://github.com/kubernetes/kops/releases/download/v1.34.3/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:dc7221347c7b14c58c553fcb9a6ef2e683de4f573ae87fc537242720c85fba8f
+    # https://github.com/kubernetes/kops/releases/download/v1.34.3/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:1dac7f14cd8f4ebf42a1224b2ab8f1b4805f2eb70aa1cadd30132c583eb1929b
+    # https://github.com/kubernetes/kops/releases/download/v1.34.3/kops-windows-amd64.sha256
+    windows-amd64: sha256:85160018324ea48bac0368185e568cbd3c07b62f17affd9f2bbeb3cf786bee14
+  v1.35.0:
+    # https://github.com/kubernetes/kops/releases/download/v1.35.0/kops-linux-amd64.sha256
+    linux-amd64: sha256:80111770d9e2157d4fbca8113fb2535610a47f7c92550332333e7f33a69d94eb
+    # https://github.com/kubernetes/kops/releases/download/v1.35.0/kops-linux-arm64.sha256
+    linux-arm64: sha256:9cfb557a4ccefd10cbd588c05bea230713d1073b79f36d4a522609a6e63f7c44
+    # https://github.com/kubernetes/kops/releases/download/v1.35.0/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:36a92c7e7abe791320c7a0fd95e81c31b86fe25902ea617caa49457e7e172dbe
+    # https://github.com/kubernetes/kops/releases/download/v1.35.0/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:60b7c5b5bcf8d8beea82d811a72d67f143a2279846df6d360199440c70ee9fe0
+    # https://github.com/kubernetes/kops/releases/download/v1.35.0/kops-windows-amd64.sha256
+    windows-amd64: sha256:e5dd352b02998ee3b33a6df9459493074db88b0f3ca4a4da44b5f94d67dc9b22
+  v1.35.1:
+    # https://github.com/kubernetes/kops/releases/download/v1.35.1/kops-linux-amd64.sha256
+    linux-amd64: sha256:30b14da38922b829157175d1c3af81de05701da6bc0456799fa1c3f2795a9f9c
+    # https://github.com/kubernetes/kops/releases/download/v1.35.1/kops-linux-arm64.sha256
+    linux-arm64: sha256:3562453155c2819c91415e72e6a8fbab894899900333286359fdbbc04361f986
+    # https://github.com/kubernetes/kops/releases/download/v1.35.1/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:100e8bbad89c51b94b489987a48f7eaf8775e3fa2dc7427c4c78185a3fef0fb4
+    # https://github.com/kubernetes/kops/releases/download/v1.35.1/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:c2614fe45b5de3c3f2f625c23bb856e6b54286600bb6236eec9a0108d6ff4a1c
+    # https://github.com/kubernetes/kops/releases/download/v1.35.1/kops-windows-amd64.sha256
+    windows-amd64: sha256:de6a676087d6986363f4f8ac66462268cf563c41f1e09d74274cb417ef961c73
+  v1.35.2:
+    # https://github.com/kubernetes/kops/releases/download/v1.35.2/kops-linux-amd64.sha256
+    linux-amd64: sha256:027a9f4e8cbbf2aa8ac4aeb19ea7d28069334ca10795c5e3fd3df2f309586704
+    # https://github.com/kubernetes/kops/releases/download/v1.35.2/kops-linux-arm64.sha256
+    linux-arm64: sha256:7fcab00bbcbe4a84280ce47661c74bf57730a8c9875cbe1ef09ac3afa07e748b
+    # https://github.com/kubernetes/kops/releases/download/v1.35.2/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:e9b5efc4bcfa038b23aa671026219c5f50c66afa1fe83698418eb3277bdcbff4
+    # https://github.com/kubernetes/kops/releases/download/v1.35.2/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:9c47e752a2d49a0d0163c365eb445f4e15444312c122f6a7ed98c9cf75a14b3d
+    # https://github.com/kubernetes/kops/releases/download/v1.35.2/kops-windows-amd64.sha256
+    windows-amd64: sha256:d346b71c91ffdae9f4ea7c4baba62035a390020981d4555baf9151b7861793e4
+  v1.36.0:
+    # https://github.com/kubernetes/kops/releases/download/v1.36.0/kops-linux-amd64.sha256
+    linux-amd64: sha256:fb92e82f5ce983abcc29f2157b30bd0cc1f4d693f3eae3599213a70542bb0b7c
+    # https://github.com/kubernetes/kops/releases/download/v1.36.0/kops-linux-arm64.sha256
+    linux-arm64: sha256:4285b94a3f645cbbaa3a628913afc3838cba17470df0298bb3f4fdff7f777e75
+    # https://github.com/kubernetes/kops/releases/download/v1.36.0/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:225dea6b34a1a44229b0617fe94180359aba7fa56ccfdd90875c477effc5be3d
+    # https://github.com/kubernetes/kops/releases/download/v1.36.0/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:c2fb5f3ad3f8d9c3ad67794f5c39186e15ac69db9b522ca4b5457800682cfe7b
+    # https://github.com/kubernetes/kops/releases/download/v1.36.0/kops-windows-amd64.sha256
+    windows-amd64: sha256:263eb43b1704f301523378b0d47901e16d8747cd40c29552aa77eb6cbf299e7f
+  v1.36.1:
+    # https://github.com/kubernetes/kops/releases/download/v1.36.1/kops-linux-amd64.sha256
+    linux-amd64: sha256:67d27e124f57da1bbf56063933ac5566c59b375167710467e420581334ca8f91
+    # https://github.com/kubernetes/kops/releases/download/v1.36.1/kops-linux-arm64.sha256
+    linux-arm64: sha256:3013ca598ec2bbb21f3dadbeb2b9fc76ea36d3a20c0f253094edf3a448d27b6e
+    # https://github.com/kubernetes/kops/releases/download/v1.36.1/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:6edb33f0f8274afbb13aaf72eaafe2666095df07803d35034e1b775b86c29e5d
+    # https://github.com/kubernetes/kops/releases/download/v1.36.1/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:4863c444966457e4d08b33f2801c0fb1cbd0be80b657e1cad0156aa3a47c665a
+    # https://github.com/kubernetes/kops/releases/download/v1.36.1/kops-windows-amd64.sha256
+    windows-amd64: sha256:614152da974e48ba839d2e43ecda743b6760b378cc383ad7e4abcc8be506d7d7
+  v1.36.2:
+    # https://github.com/kubernetes/kops/releases/download/v1.36.2/kops-linux-amd64.sha256
+    linux-amd64: sha256:0a497df3665569f07c76c31a245ab2cc69e1d327faf7805b83358fde5a4b8da1
+    # https://github.com/kubernetes/kops/releases/download/v1.36.2/kops-linux-arm64.sha256
+    linux-arm64: sha256:a76472e9b4ca549202fda98bd706d593be550c203eb5b02c9fbbfd8c20dc5419
+    # https://github.com/kubernetes/kops/releases/download/v1.36.2/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:94c022b42e43cf9c09e2f7cbc2a78ae509f547799597111dd75a9d4f28df40da
+    # https://github.com/kubernetes/kops/releases/download/v1.36.2/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:55fe326d78f13bc7580589959c82103b4ef319a3418468b8659d772d86dc6806
+    # https://github.com/kubernetes/kops/releases/download/v1.36.2/kops-windows-amd64.sha256
+    windows-amd64: sha256:96dbdfbfeff3ae499cc37c1f0846b540633b406e9e7caa84f82c17aff4120078
+  v1.36.3:
+    # https://github.com/kubernetes/kops/releases/download/v1.36.3/kops-linux-amd64.sha256
+    linux-amd64: sha256:4fda93d1ef92ab525af6acc591e8de6ce9801b14e636772971175f131ecf93d5
+    # https://github.com/kubernetes/kops/releases/download/v1.36.3/kops-linux-arm64.sha256
+    linux-arm64: sha256:439743db733317b2acd21b79916fe6e9ba9125fb832267c3eafa0dfd6ed5a850
+    # https://github.com/kubernetes/kops/releases/download/v1.36.3/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:635cfc9efbd8125081501d1609c507be504e7f4aeb9ecdc457239e21b9700c8b
+    # https://github.com/kubernetes/kops/releases/download/v1.36.3/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:45d74cd13cd51d979bd1d956ad74dbefdce6b44f80785fb909bc7a7abad3cdac
+    # https://github.com/kubernetes/kops/releases/download/v1.36.3/kops-windows-amd64.sha256
+    windows-amd64: sha256:f1d4cc5e156bd903e8c4365a61f23602a06ddb26ed0f78785df180c258d97516
+  v1.37.0:
+    # https://github.com/kubernetes/kops/releases/download/v1.37.0/kops-linux-amd64.sha256
+    linux-amd64: sha256:5a76fc85ab2adae61c6331cbbcb1f3ad459584dfc34e80969ea6c7851a723c84
+    # https://github.com/kubernetes/kops/releases/download/v1.37.0/kops-linux-arm64.sha256
+    linux-arm64: sha256:03bb4be7831cbd210279abaa36daca2701882a9d95cfa97434427ac38ccb17e9
+    # https://github.com/kubernetes/kops/releases/download/v1.37.0/kops-darwin-amd64.sha256
+    darwin-amd64: sha256:fe78f0150d182021b7d2ee3b9b410f68d6797fc072ccd6c96ac88d32ce089c46
+    # https://github.com/kubernetes/kops/releases/download/v1.37.0/kops-darwin-arm64.sha256
+    darwin-arm64: sha256:01c021cdf007ae8de8102c067dc3c5eb35d26e5b6f4fd639e4e3f4b2d64746a0
+    # https://github.com/kubernetes/kops/releases/download/v1.37.0/kops-windows-amd64.sha256
+    windows-amd64: sha256:0e8ffb18be138fb720d6b9eb414547c3e1d33cbe38e47d8b62ac3b80d0f12d04
